@@ -1,0 +1,7 @@
+{
+  "name": "E-Masjid Connect",
+  "description": "A comprehensive mosque management application featuring real-time financial tracking, donation program management, and an AI-powered assistant for community engagement.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
